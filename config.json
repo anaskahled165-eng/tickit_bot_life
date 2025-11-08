@@ -1,0 +1,28 @@
+{
+    "ratingsLogChannelId": "قناة لوقات التقييم",
+    "ticketStatusChannelId": "قناة لوقات فتح تذكرة و اغلاق تذكرة",
+    "ticketSystemStatusChannelId": "قناة لوقات تغيير حالة التذاكر",
+    "ticketCategories": {
+        "complaints": {
+            "label": "الشكاوى",
+            "emoji": "ايموجي الي انت عيزه",
+            "parentCategoryId": "الكاتيجوري",            
+            "roleId": "ايدي الرول",             
+            "logChannelId": "قناة الوقات"
+        },                                                       
+        "support": {
+            "label": "الدعم الفني ",
+            "emoji": " ايموجي الي انت عيزه",
+            "parentCategoryId": "الكاتيجوري",
+            "roleId": " ايدي الرول",
+            "logChannelId": " قناة الوقات"
+        },
+        "suggestions": {
+            "label": "الاقتراحات ",
+            "emoji": " ايموجي الي انت عيزه",
+            "parentCategoryId": "الكاتيجوري",
+            "roleId": " ايدي الرول",
+            "logChannelId": " قناة الوقات"
+        }
+    }
+}
